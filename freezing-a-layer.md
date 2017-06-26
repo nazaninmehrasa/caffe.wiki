@@ -1,6 +1,6 @@
 prototxt file: 
 
-`param {
+`param {\n
 `
     `lr_mult: 2
 `
