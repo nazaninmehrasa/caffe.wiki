@@ -1,17 +1,17 @@
 prototxt file: 
 
- `param {`
+ ``param {``
 
- `lr_mult: 2`
+    ``lr_mult: 2``
 
-    `decay_mult: 1`
+    ``decay_mult: 1``
 
-  `}`
+  ``}``
 
-  `param {`
+  ``param {``
 
-    `lr_mult: 5`
+    ``lr_mult: 5``
 
-    `decay_mult: 0`
+    ``decay_mult: 0``
 
-  `}`
+  ``}``
